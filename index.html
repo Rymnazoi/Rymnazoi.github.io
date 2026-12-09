@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth motion-reduce:scroll-auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rangga Sukma Aditya | Portfolio</title>
+  <meta name="description" content="Informatics Engineering student at Universitas Sriwijaya. Web, UI/UX and design projects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-paper: #eceee8;
+      --color-ink: #11131a;
+      --color-muted: #555a66;
+      --color-cobalt: #2f45d8;
+      --color-lime: #d4f25a;
+      --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+      --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, monospace;
+    }
+    @layer base {
+      :focus-visible { outline: 2px solid var(--color-cobalt); outline-offset: 4px; }
+      section[id], footer[id] { scroll-margin-top: 1rem; }
+    }
+    @utility btn {
+      @apply inline-flex items-center justify-center gap-2 border border-ink px-6 py-3.5 text-sm font-semibold transition duration-200 hover:-translate-y-0.5 motion-reduce:transform-none;
+    }
+    /* Square "resize handle", like a selected layer in a design tool */
+    @utility handle {
+      @apply absolute size-2 border border-cobalt bg-paper sm:size-2.5;
+    }
+    @utility tag {
+      @apply border border-ink/20 px-2.5 py-1 font-mono text-xs;
+    }
+  </style>
+</head>
+<body class="bg-paper font-sans text-ink antialiased selection:bg-lime">
+  <a href="#projects" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-10 focus:bg-ink focus:px-4 focus:py-2 focus:text-paper">Skip to projects</a>
+
+  <!-- ============ HEADER + HERO ============ -->
+  <div class="mx-auto flex min-h-svh max-w-7xl flex-col px-5 sm:px-8">
+    <header class="flex items-center justify-between border-b border-ink/15 py-5">
+      <a href="#" class="font-display text-xl font-extrabold tracking-tight">RSA<span class="text-cobalt">.</span></a>
+      <nav aria-label="Main" class="flex gap-6 text-sm font-medium">
+        <a href="#projects" class="underline-offset-4 hover:underline">Projects</a>
+        <a href="#contact" class="underline-offset-4 hover:underline">Contact</a>
+      </nav>
+    </header>
+
+    <main class="flex flex-1 flex-col items-center justify-center py-14 text-center">
+      <h1 aria-label="Rangga Sukma Aditya" class="font-display text-[clamp(3.25rem,14vw,10rem)] font-extrabold uppercase leading-[0.92] tracking-tight">
+        <span aria-hidden="true" class="block">Rangga</span>
+        <span aria-hidden="true" class="flex items-center justify-center gap-[0.18em]">
+          <!-- PHOTO: put "photo.jpg" in an "images" folder. The initials show until then. -->
+          <span class="relative inline-grid h-[0.72em] w-[1.05em] shrink-0 -rotate-3 place-items-center overflow-hidden bg-cobalt text-lime transition-transform duration-300 hover:rotate-0">
+            <span class="text-[0.34em]">RSA</span>
+            <img src="images/photo.jpg" alt="" class="absolute inset-0 size-full object-cover" onerror="this.remove()">
+          </span>
+          Sukma
+        </span>
+        <span aria-hidden="true" class="relative mt-[0.08em] inline-block border border-cobalt px-[0.1em] py-[0.04em] sm:border-2">
+          Aditya
+          <i class="handle -left-1 -top-1 sm:-left-1.5 sm:-top-1.5"></i>
+          <i class="handle -right-1 -top-1 sm:-right-1.5 sm:-top-1.5"></i>
+          <i class="handle -bottom-1 -left-1 sm:-bottom-1.5 sm:-left-1.5"></i>
+          <i class="handle -bottom-1 -right-1 sm:-bottom-1.5 sm:-right-1.5"></i>
+        </span>
+      </h1>
+
+      <p class="mt-10 max-w-xl text-balance text-lg text-muted sm:text-xl">
+        Informatics Engineering Student at Universitas Sriwijaya — <strong class="font-semibold text-ink">Web, UI/UX &amp; Design Projects</strong>
+      </p>
+
+      <div class="mt-8 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
+        <a href="./creative-portfolio.pdf" download class="btn bg-ink text-paper hover:border-cobalt hover:bg-cobalt">
+          Download Creative Portfolio (PDF) <span aria-hidden="true">↓</span>
+        </a>
+        <a href="#projects" class="btn hover:bg-lime">View Projects</a>
+      </div>
+    </main>
+  </div>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" aria-labelledby="projects-title" class="border-t border-ink/15">
+    <div class="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-28">
+      <div>
+        <h2 id="projects-title" class="font-display text-5xl font-extrabold uppercase tracking-tight sm:text-7xl">Projects</h2>
+      </div>
+
+      <div class="mt-12 divide-y divide-ink/15 border-t border-ink/15">
+
+        <!-- ---------- 1. RSTO ---------- -->
+        <article class="grid gap-8 py-12 lg:grid-cols-12 lg:gap-12">
+          <!-- SCREENSHOT: save as "images/rsto.png" (16:10, e.g. 1600×1000). It covers the placeholder automatically. -->
+          <figure class="group relative aspect-[16/10] overflow-hidden border border-ink/15 bg-[#dfe3f7] lg:col-span-7">
+            <div class="absolute inset-0 grid place-content-center gap-2 p-4 text-center">
+              <span class="font-display text-4xl font-extrabold text-cobalt sm:text-6xl">Rsto</span>
+              <span class="font-mono text-xs text-muted">Screenshot: images/rsto.png</span>
+            </div>
+            <img src="images/rsto.png" alt="Screenshot of the Rsto restaurant management system" class="absolute inset-0 size-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transform-none" onerror="this.remove()">
+          </figure>
+          <div class="lg:col-span-5 lg:self-center">
+            <p class="font-mono text-sm text-cobalt">01 / Team project</p>
+            <h3 class="mt-2 font-display text-4xl font-extrabold">Rsto</h3>
+            <p class="mt-4 text-muted">A restaurant management system and Figma prototype, backed by a relational database for orders, menu items and operational records.</p>
+            <ul aria-label="Tags" class="mt-5 flex flex-wrap gap-2">
+              <li class="tag">Database</li><li class="tag">UI/UX</li><li class="tag">MySQL / MariaDB</li><li class="tag">SQL</li><li class="tag">Figma</li>
+            </ul>
+            <details class="group mt-6 border-y border-ink/15">
+              <summary class="flex cursor-pointer list-none items-center justify-between py-3 text-sm font-semibold [&::-webkit-details-marker]:hidden">Project details <span aria-hidden="true" class="text-xl transition-transform group-open:rotate-45">+</span></summary>
+              <dl class="grid grid-cols-[6rem_1fr] gap-y-2 pb-4 text-sm">
+                <dt class="text-muted">Format</dt><dd>Team-built system and prototype</dd>
+                <dt class="text-muted">Data</dt><dd>Orders, menu items, operational records</dd>
+                <dt class="text-muted">Tools</dt><dd>MySQL / MariaDB, SQL, Figma</dd>
+              </dl>
+            </details>
+          </div>
+        </article>
+
+        <!-- ---------- 2. CINEBITE ---------- -->
+        <article class="grid gap-8 py-12 lg:grid-cols-12 lg:gap-12">
+          <!-- SCREENSHOT: save as "images/cinebite.png" (16:10, e.g. 2–3 phone screens side by side). -->
+          <figure class="group relative aspect-[16/10] overflow-hidden border border-ink/15 bg-ink lg:col-span-7">
+            <div class="absolute inset-0 grid place-content-center gap-2 p-4 text-center">
+              <span class="font-display text-4xl font-extrabold text-lime sm:text-6xl">CineBite</span>
+              <span class="font-mono text-xs text-paper/70">Screenshot: images/cinebite.png</span>
+            </div>
+            <img src="images/cinebite.png" alt="Screens from the CineBite mobile app prototype" class="absolute inset-0 size-full bg-ink object-contain transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transform-none" onerror="this.remove()">
+          </figure>
+          <div class="lg:col-span-5 lg:self-center">
+            <p class="font-mono text-sm text-cobalt">02 / Mobile prototype</p>
+            <h3 class="mt-2 font-display text-4xl font-extrabold">CineBite</h3>
+            <p class="mt-4 text-muted">An interactive prototype uniting showtimes and ticketing across theater platforms, with food and drink ordering for the chosen theater.</p>
+            <ul aria-label="Tags" class="mt-5 flex flex-wrap gap-2">
+              <li class="tag">UI/UX</li><li class="tag">Mobile</li><li class="tag">Figma</li>
+            </ul>
+            <details class="group mt-6 border-y border-ink/15">
+              <summary class="flex cursor-pointer list-none items-center justify-between py-3 text-sm font-semibold [&::-webkit-details-marker]:hidden">Project details <span aria-hidden="true" class="text-xl transition-transform group-open:rotate-45">+</span></summary>
+              <dl class="grid grid-cols-[6rem_1fr] gap-y-2 pb-4 text-sm">
+                <dt class="text-muted">Format</dt><dd>Interactive Figma prototype</dd>
+                <dt class="text-muted">Flow</dt><dd>Showtimes, tickets, in-app food and beverage orders</dd>
+                <dt class="text-muted">Idea</dt><dd>One app instead of separate theater platforms</dd>
+              </dl>
+            </details>
+          </div>
+        </article>
+
+        <!-- ---------- 3. IMUNANAK ---------- -->
+        <article class="grid gap-8 py-12 lg:grid-cols-12 lg:gap-12">
+          <!-- SCREENSHOT: save as "images/imunanak.png" (16:10, e.g. 1600×1000). -->
+          <figure class="group relative aspect-[16/10] overflow-hidden border border-ink/15 bg-lime lg:col-span-7">
+            <div class="absolute inset-0 grid place-content-center gap-2 p-4 text-center">
+              <span class="font-display text-4xl font-extrabold sm:text-6xl">Imunanak</span>
+              <span class="font-mono text-xs">Screenshot: images/imunanak.png</span>
+            </div>
+            <img src="images/imunanak.png" alt="Screenshot of the Imunanak immunization schedule web app" class="absolute inset-0 size-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transform-none" onerror="this.remove()">
+          </figure>
+          <div class="lg:col-span-5 lg:self-center">
+            <p class="font-mono text-sm text-cobalt">03 / Web app</p>
+            <h3 class="mt-2 font-display text-4xl font-extrabold">Imunanak</h3>
+            <p class="mt-4 text-muted">A responsive child immunization schedule that helps parents track what's due, clearly.</p>
+            <ul aria-label="Tags" class="mt-5 flex flex-wrap gap-2">
+              <li class="tag">Web</li><li class="tag">HTML</li><li class="tag">Tailwind CSS</li>
+            </ul>
+            <details class="group mt-6 border-y border-ink/15">
+              <summary class="flex cursor-pointer list-none items-center justify-between py-3 text-sm font-semibold [&::-webkit-details-marker]:hidden">Project details <span aria-hidden="true" class="text-xl transition-transform group-open:rotate-45">+</span></summary>
+              <dl class="grid grid-cols-[6rem_1fr] gap-y-2 pb-4 text-sm">
+                <dt class="text-muted">Format</dt><dd>Responsive web app</dd>
+                <dt class="text-muted">For</dt><dd>Parents tracking immunization schedules</dd>
+                <dt class="text-muted">Tools</dt><dd>HTML, Tailwind CSS</dd>
+              </dl>
+            </details>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="contact" class="bg-ink text-paper">
+    <div class="mx-auto max-w-7xl px-5 pb-8 pt-20 sm:px-8">
+      <div class="grid gap-12 md:grid-cols-2">
+        <div>
+          <h2 class="font-display text-4xl font-extrabold sm:text-5xl">Let's connect<span class="text-lime">.</span></h2>
+          <a href="./creative-portfolio.pdf" download class="btn mt-8 border-lime text-lime hover:bg-lime hover:text-ink">Creative Portfolio (PDF) <span aria-hidden="true">↓</span></a>
+        </div>
+        <ul class="divide-y divide-paper/20 border-y border-paper/20">
+          <li><a href="mailto:ranggasukma715@gmail.com" class="flex flex-col gap-1 py-4 hover:text-lime sm:flex-row sm:justify-between"><span class="font-mono text-xs text-paper/60">Email</span><span class="break-all">ranggasukma715@gmail.com</span></a></li>
+          <li><a href="https://www.linkedin.com/in/ranggaa-adityaa" target="_blank" rel="noopener noreferrer" class="flex flex-col gap-1 py-4 hover:text-lime sm:flex-row sm:justify-between"><span class="font-mono text-xs text-paper/60">LinkedIn</span><span>in/ranggaa-adityaa ↗</span></a></li>
+          <li><a href="https://www.instagram.com/ranggsk" target="_blank" rel="noopener noreferrer" class="flex flex-col gap-1 py-4 hover:text-lime sm:flex-row sm:justify-between"><span class="font-mono text-xs text-paper/60">Instagram</span><span>@ranggsk ↗</span></a></li>
+        </ul>
+      </div>
+
+      <!-- Giant wordmark: SVG so it always fits the width exactly -->
+      <svg viewBox="0 0 1000 215" class="mt-16 w-full fill-paper" aria-hidden="true">
+        <text x="0" y="205" textLength="1000" lengthAdjust="spacingAndGlyphs" class="font-display font-extrabold" font-size="270">RANGGA</text>
+      </svg>
+      <div class="mt-6 flex justify-between gap-4 border-t border-paper/20 pt-5 font-mono text-xs text-paper/60">
+        <span>© 2026 Rangga Sukma Aditya</span>
+        <a href="#" class="hover:text-lime">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
